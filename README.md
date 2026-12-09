@@ -6,3 +6,4 @@ Bu günlükte, programlama derslerinde öğrendiğim konuları ve özellikle der
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 09.12.2026 | Derin kopya (deep copy) | [cpp/derin-kopya.md](cpp/derin-kopya.md) |
